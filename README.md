@@ -15,3 +15,18 @@ The screenshot shows:
 - A TRC20 USDT balance and network label.
 
 This is a visual reference only. It does not provide wallet credentials, private keys, or a service that distributes free USDT.
+
+## Aptos CLI installer
+
+Install the latest Aptos CLI build:
+
+```bash
+python3 install_cli.py
+```
+
+Install a specific version or build from source:
+
+```bash
+python3 install_cli.py --cli-version 7.6.0
+python3 install_cli.py --from-source
+```
